@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqblocks-openpgp"
+version = "0.1.0"
+description = "Post-Quantum OpenPGP SDK per RFC 9980 and NIST FIPS 203/204/205"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [
+    { name = "Govind Dubey", email = "govinddubeycse+pqblocks@gmail.com" },
+]
+maintainers = [
+    { name = "Govind Dubey", email = "govinddubeycse+pqblocks@gmail.com" },
+]
+keywords = [
+    "post-quantum",
+    "pqc",
+    "openpgp",
+    "rfc9980",
+    "ml-kem",
+    "ml-dsa",
+    "slh-dsa",
+    "fips-203",
+    "fips-204",
+    "fips-205",
+    "cnsa-2.0",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security :: Cryptography",
+    "Typing :: Typed",
+]
+dependencies = [
+    "cryptography>=47.0.0",
+    "liboqs-python>=0.16.0.1",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+]
+
+[project.urls]
+Homepage = "https://pqblocks.github.io"
+Repository = "https://github.com/PQBlocks/openpgp"
+Documentation = "https://pqblocks.github.io/packages/openpgp/"
+Issues = "https://github.com/PQBlocks/openpgp/issues"
+
+[project.scripts]
+pqblocks-openpgp = "pqblocks_openpgp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pqblocks_openpgp = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

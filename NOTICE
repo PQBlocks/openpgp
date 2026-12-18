@@ -1,0 +1,12 @@
+PQBlocks openpgp (pqblocks-openpgp)
+Copyright 2026 Govind Dubey (@MrGovindDubey) <govinddubeycse+pqblocks@gmail.com>
+
+This product includes software developed for the PQBlocks project
+(https://pqblocks.github.io).
+
+ML-KEM, X25519, X448, Ed25519, AES-GCM, and AES-256-KW operations delegate to
+the Python `cryptography` package (https://cryptography.io), licensed under
+Apache-2.0 OR BSD-3-Clause.
+
+ML-DSA and SLH-DSA operations delegate to `liboqs-python` / `liboqs`
+(https://github.com/open-quantum-safe/liboqs-python), licensed under MIT.

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "pqblocks-openpgp: Post-Quantum OpenPGP SDK per RFC 9980 and NIST FIPS 203/204/205"
+version: 0.1.0
+date-released: 2026-12-18
+license: Apache-2.0
+repository-code: "https://github.com/PQBlocks/openpgp"
+url: "https://pqblocks.github.io"
+authors:
+  - family-names: Dubey
+    given-names: Govind
+    email: govinddubeycse+pqblocks@gmail.com
+    alias: MrGovindDubey
+keywords:
+  - post-quantum-cryptography
+  - openpgp
+  - rfc9980
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+  - fips-203
+  - fips-204
+  - fips-205

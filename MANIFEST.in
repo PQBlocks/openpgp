@@ -1,0 +1,4 @@
+include LICENSE NOTICE README.md CITATION.cff *.md
+include bin/pqblocks-openpgp
+recursive-include examples *.py
+recursive-include tests *.py *.json

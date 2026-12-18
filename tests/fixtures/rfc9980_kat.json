@@ -1,0 +1,110 @@
+{
+  "kem_ml_kem_1024": {
+    "algorithm": "ML-KEM-1024",
+    "ciphertext_bytes": 1568,
+    "ciphertext_sha256": "c3e16a20cc620a7726abbfaad47931ee9a9b8ce76a54449c24afd8528b7b50d2",
+    "encap_key_sha256": "8db29a2cada949401e4bab7a830cb0a9b440801b12fda95b07f74e7c6511fc82",
+    "encapsulation_key_bytes": 1568,
+    "expected_ciphertext_bytes": 1568,
+    "kind": "KEM",
+    "roundtrip_decap_matches": true,
+    "shared_secret_bytes": 32,
+    "shared_secret_sha256": "26d0bb76d9c65e23a486b1eef717cdee6a207ab2667ae4417bbd4f4c02c00abc",
+    "tampered_ciphertext_rejected": true
+  },
+  "kem_ml_kem_512": {
+    "algorithm": "ML-KEM-512",
+    "ciphertext_bytes": 768,
+    "ciphertext_sha256": "6f2960a7e27309175e1e027360653102680c78f75a43865bc96e35ddd8e459b8",
+    "encap_key_sha256": "4886a89aaed37b74bbb5545e215f43e48298e9c05c3a098a8d4d6656b0bc03f5",
+    "encapsulation_key_bytes": 800,
+    "expected_ciphertext_bytes": 768,
+    "kind": "KEM",
+    "roundtrip_decap_matches": true,
+    "shared_secret_bytes": 32,
+    "shared_secret_sha256": "4fdf844c2432a4dee8d9d23324fe13fcc9e23d20ad78508fe33d280b82d9b69b",
+    "tampered_ciphertext_rejected": true
+  },
+  "kem_ml_kem_768": {
+    "algorithm": "ML-KEM-768",
+    "ciphertext_bytes": 1088,
+    "ciphertext_sha256": "0f27af537602af1d7194e315ef7b12d3fa00a323948c0fca639633c595c5d32a",
+    "encap_key_sha256": "3e5cb9bbecc4b6aafd91651d4e7371e83d0fc58ebb374467228deb21ef4fa6d1",
+    "encapsulation_key_bytes": 1184,
+    "expected_ciphertext_bytes": 1088,
+    "kind": "KEM",
+    "roundtrip_decap_matches": true,
+    "shared_secret_bytes": 32,
+    "shared_secret_sha256": "a198064817da11d2bb25226583f22bce6f0458187914e166f6bc88107ea56760",
+    "tampered_ciphertext_rejected": true
+  },
+  "sig_ml_dsa_65": {
+    "algorithm": "ML-DSA-65",
+    "expected_public_key_bytes": 1952,
+    "expected_signature_bytes": 3309,
+    "kind": "SIGNATURE",
+    "message": "rfc9980-pq-openpgp-sdk-kat",
+    "message_bytes": 26,
+    "public_key_bytes": 1952,
+    "public_key_sha256": "1c9312e584aa2f45042e700161cbaef86ba9d44cfcfe8ef7b3c1567a9a608c31",
+    "signature_bytes": 3309,
+    "signature_sha256": "0c9f9d7dd741c5f1b4b7409c9975aa9ce10c4e1f175045064ae1fe09d1c054f0",
+    "tampered_message_rejected": true,
+    "tampered_signature_rejected": true,
+    "verify_accepts": true
+  },
+  "sig_ml_dsa_87": {
+    "algorithm": "ML-DSA-87",
+    "expected_public_key_bytes": 2592,
+    "expected_signature_bytes": 4627,
+    "kind": "SIGNATURE",
+    "message": "rfc9980-pq-openpgp-sdk-kat",
+    "message_bytes": 26,
+    "public_key_bytes": 2592,
+    "public_key_sha256": "745fa0d65c45619058d47d1ac83b136cb2c505d36ea9426c8d3d19b436712f89",
+    "signature_bytes": 4627,
+    "signature_sha256": "a2b375130c53314294e8c6d41ba40356eff28217771c65e24cb969d2dffd22c6",
+    "tampered_message_rejected": true,
+    "tampered_signature_rejected": true,
+    "verify_accepts": true
+  },
+  "sig_slh_dsa_shake_128s": {
+    "algorithm": "SLH_DSA_PURE_SHAKE_128S",
+    "expected_public_key_bytes": 32,
+    "expected_signature_bytes": 7856,
+    "kind": "SIGNATURE",
+    "message": "rfc9980-pq-openpgp-sdk-kat",
+    "message_bytes": 26,
+    "public_key_bytes": 32,
+    "public_key_sha256": "9bbf1f17c1088aa2df5a62a3bda56540ccef6e08acaebb0dd951cd8b686df703",
+    "signature_bytes": 7856,
+    "signature_sha256": "70c9eae3413771cb9353f9334ff0092128646ff9d4cf815474f1dbc08fbf807c",
+    "tampered_message_rejected": true,
+    "tampered_signature_rejected": true,
+    "verify_accepts": true
+  },
+  "wire_format_composite_pkesk": {
+    "algorithm_id": 29,
+    "algorithm_name": "ML-KEM-768+X25519",
+    "expected_total_pkesk_octets": 1153,
+    "fields": [
+      {
+        "name": "algorithm_id",
+        "octets": 1
+      },
+      {
+        "name": "x25519_ciphertext",
+        "octets": 32
+      },
+      {
+        "name": "x25519_key_share",
+        "octets": 32
+      },
+      {
+        "name": "ml_kem_768_ciphertext",
+        "octets": 1088
+      }
+    ],
+    "total_pkesk_octets": 1153
+  }
+}
